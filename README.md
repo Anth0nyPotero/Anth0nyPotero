@@ -2,6 +2,6 @@
 
 <div align="center">
   <a href="https://stormbringer-cookie.straw.page">
-    <img width="427" height="115" alt="Drawing-2 sketchpad (1)" src="https://github.com/user-attachments/assets/bfb96aa1-7fb1-4ff3-8bdf-9d932e3b5da4" />
+    <img width="213.5" height="57.5" alt="Drawing-2 sketchpad (1)" src="https://github.com/user-attachments/assets/bfb96aa1-7fb1-4ff3-8bdf-9d932e3b5da4" />
   </a>
 </div>
